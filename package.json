@@ -1,0 +1,37 @@
+{
+  "name": "l6-learning-accelerator",
+  "version": "1.0.0",
+  "description": "L6 Learning Accelerator - 2-signal fusion retrieval with temporal routing for enhanced memory access",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:basic": "node --test test/basic.test.js",
+    "test:core": "node --test test/core-logic.test.js",
+    "test:comprehensive": "node --test test/comprehensive.test.js",
+    "test:coverage": "node --test --experimental-test-coverage test/*.test.js"
+  },
+  "keywords": [
+    "learning",
+    "memory",
+    "retrieval",
+    "spaced-repetition",
+    "knowledge-graph",
+    "openclaw",
+    "skill"
+  ],
+  "author": "怀布尔",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/怀布尔/l6-learning-accelerator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/怀布尔/l6-learning-accelerator/issues"
+  },
+  "homepage": "https://github.com/怀布尔/l6-learning-accelerator#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

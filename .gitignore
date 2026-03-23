@@ -1,0 +1,31 @@
+# Node modules
+node_modules/
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Test data (keep structure, ignore content)
+test-l6-data/*.json
+!test-l6-data/.gitkeep
